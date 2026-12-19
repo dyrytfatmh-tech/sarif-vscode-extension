@@ -1,4 +1,8 @@
-[![](https://vsmarketplacebadge.apphb.com/version-short/MS-SarifVSCode.sarif-viewer.svg)](https://marketplace.visualstudio.com/items?itemName=MS-SarifVSCode.sarif-viewer)
+const sarifExt = extensions.getExtension('MS-SarifVSCode.sarif-viewer');
+if (!sarifExt.isActive) await sarifExt.activate();
+await sarifExt.exports.openLogs([
+   Uri.file('c:/samples/demo.sarif'),
+]);[![](https://vsmarketplacebadge.apphb.com/version-short/MS-SarifVSCode.sarif-viewer.svg)](https://marketplace.visualstudio.com/items?itemName=MS-SarifVSCode.sarif-viewer)
 [![](https://vsmarketplacebadge.apphb.com/downloads-short/MS-SarifVSCode.sarif-viewer.svg)](https://marketplace.visualstudio.com/items?itemName=MS-SarifVSCode.sarif-viewer)
 
 # SARIF Viewer for Visual Studio Code
